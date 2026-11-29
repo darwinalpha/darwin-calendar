@@ -1,0 +1,30 @@
+[project]
+name = "darwin-calendar"
+version = "0.1.0"
+description = "Trading-calendar and date utilities for Darwin data tools"
+readme = "README.md"
+authors = [
+    { name = "Hong", email = "sardineclub@126.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "exchange-calendars>=4.13,<5",
+    "python-dateutil>=2.9",
+]
+
+[project.urls]
+"Chinese Documentation" = "https://github.com/darwinalpha/darwin-calendar/blob/main/README.cn.md"
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+all = ["pytest>=7.0"]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+python_files = "test_*.py"
+addopts = "-v"
